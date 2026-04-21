@@ -1,0 +1,10 @@
+streamlit
+torch
+torchvision
+groq
+python-dotenv
+Pillow
+ddgs
+requests
+lxml
+primp

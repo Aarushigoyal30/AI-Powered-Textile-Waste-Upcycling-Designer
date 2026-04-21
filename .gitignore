@@ -1,0 +1,29 @@
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large Project Safes (Model & Dataset)
+textilenet_resnet18.pth
+dataset.zip
+dataset_unzipped/
+
+# Unwanted directories
+ai-textile/
+test_groq.py
+verify_textilenet.py
+check_models.py
+
+# Streamlit
+.streamlit/
